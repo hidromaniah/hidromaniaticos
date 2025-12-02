@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energía Hidráulica - Web Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+<div class="contenedor">
+
+<!-- Fondo animado -->
+<canvas id="particles"></canvas>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Hidráulica</div>
+
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+    <ul class="menu">
+        <li><a href="#intro">Introducción</a></li>
+        <li><a href="#tipos">Tipos</a></li>
+        <li><a href="#media">Multimedia</a></li>
+        <li><a href="#imagenes">Imágenes</a></li>
+        <li><a href="#comentario">Comentario</a></li>
+    </ul>
+</nav>
+
+<!-- OLAS ANIMADAS -->
+<div class="olas">
+    <div class="ola ola1"></div>
+    <div class="ola ola2"></div>
+    <div class="ola ola3"></div>
+</div>
+
+<!-- HERO -->
+<header class="hero sr-anim">
+    <h1 class="titulo">Energía Hidráulica</h1>
+    <p class="subtitulo">Potencia natural transformada en electricidad</p>
+
+    <button class="btn" onclick="modoOscuro()">🌙 Modo Oscuro / ☀️ Claro</button>
+</header>
+
+<!-- FRAME -->
+<section class="glass frame-container sr-anim">
+    <h2>Creadoras </h2>
+    <br>
+    <br>
+    <ul>
+        <li>INGRID</li>
+        <LI>EDITH</LI>
+        <li>NOEMI</li>
+        <li>LORENA</li>
+        <LI>DANNA</LI>
+        <LI>HERMIONE</LI>
+    </ul>
+    <h2>Síguenos en Instagram</h2>
+
+    <!-- Icono de Instagram -->
+    <a href="https://www.instagram.com/hidro_mania_?igsh=MWt1ZHJpdm93YWVpeA==" target="_blank" class="social-icon">
+        <img src="imagenes/instagram.jpg" alt="Instagram" class="icono-red">
+        <p>Instagram</p>
+    </a>
+</section>
+
+<!-- INTRODUCCIÓN -->
+<section id="intro" class="intro glass sr-anim">
+    <h2>Introducción</h2>
+    <p>
+        La energía hidráulica, o hidroenergía, es una fuente renovable que aprovecha la fuerza del agua en movimiento para generar electricidad. Este proceso se realiza principalmente en centrales hidroeléctricas, que transforman la energía cinética y potencial del agua en energía eléctrica.
+        <br>
+        <br>
+        El funcionamiento básico implica la construcción de una presa para crear un embalse, almacenando agua y generando una diferencia de altura. El agua se conduce a través de tuberías hacia turbinas, que giran por la fuerza del agua. Estas turbinas están conectadas a generadores que convierten la energía mecánica en electricidad.
+        La energía hidráulica presenta varias ventajas, como su carácter renovable y su baja emisión de gases contaminantes durante la operación. Además, los embalses pueden ayudar en el control de inundaciones y proporcionar agua para riego.
+        Sin embargo, también existen desventajas. 
+        <br>
+        <br>
+        La construcción de presas puede tener un impacto ambiental significativo, alterando los ecosistemas fluviales y afectando a las comunidades locales. La producción de energía también depende de las condiciones climáticas, siendo vulnerable a sequías.
+        A pesar de estos desafíos, la energía hidráulica sigue siendo una fuente importante de electricidad en muchos países. Se están explorando nuevas tecnologías, como las centrales hidroeléctricas de pasada, que minimizan el impacto ambiental al no requerir grandes embalses.
+        En resumen, la energía hidráulica es una opción valiosa en la transición hacia un sistema energético más sostenible. Su desarrollo debe equilibrar la necesidad de electricidad con la protección del medio ambiente y el bienestar de las comunidades afectadas. La innovación y la planificación cuidadosa son clave para maximizar los beneficios de esta fuente de energía renovable.
+        </p>
+        </section>
+
+<!-- TABLAS -->
+<section id="tipos" class="seccion sr-anim">
+    <h2><br>Ventajas vs Desventajas </h2>
+    <table class="tabla glass">
+        <tr><th>Ventajas</th><th>Desventajas</th></tr>
+        <tr><td>Renovable: El agua es un recurso renovable, siempre y cuando se gestione de manera sostenible.
+        </td><td>Impacto Ambiental: La construcción de presas puede alterar los ecosistemas fluviales, inundar tierras y afectar la fauna y flora.</td></tr>
+        <tr><td>Bajas Emisiones: No produce emisiones directas de gases de efecto invernadero durante la generación de electricidad.</td>
+        <td>Desplazamiento de Comunidades: La construcción de embalses puede requerir el desplazamiento de poblaciones locales.</td></tr>
+        <tr><td>Almacenamiento de Energía: Los embalses actúan como sistemas de almacenamiento de energía, permitiendo ajustar la producción a la demanda.
+        </td><td>Dependencia Climática: La producción de energía depende de la disponibilidad de agua, siendo vulnerable a sequías..</td></tr>
+        <tr><td>Control de Inundaciones: Los embalses pueden ayudar a regular el caudal de los ríos y reducir el riesgo de inundaciones.</td>
+        </td><td> Altos Costos Iniciales: La construcción de centrales hidroeléctricas requiere una gran inversión inicial.</td></tr>
+         <tr><td>Riego: El agua almacenada puede utilizarse para riego agrícola.</td>
+        </td><td>Sedimentación: Los embalses pueden llenarse de sedimentos, reduciendo su capacidad y vida útil.</td></tr>
+    </table>
+</section>
+<br>
+<br>
+
+<!-- TABLA CON FONDO DE IMAGEN -->
+<section class="seccion sr-anim">
+    <h2>Tabla con Fondo de Imagen</h2>
+
+    <table class="tabla-img-fondo glass">
+        <tr><th>Aspecto</th><th>Descripción</th></tr>
+
+        <tr>
+            <td>¿Qué es?</td>
+            <td>La energía hidráulica utiliza la fuerza del agua en movimiento para generar electricidad.</td>
+        </tr>
+
+        <tr>
+            <td>Aplicaciones</td>
+            <td>Generación eléctrica, riego agrícola y control de inundaciones.</td>
+        </tr>
+
+        <tr>
+            <td>Importancia</td>
+            <td>Es una fuente renovable, limpia y confiable para la producción de energía.</td>
+        </tr>
+    </table>
+</section>
+
+<!-- TABLA CON IMAGEN -->
+<section class="seccion sr-anim">
+    <h2>Tipos De Energias Hidraulicas</h2>
+    <table class="tabla-img glass">
+        <tr><th>Tipos</th><th>Imagen</th></tr>
+        <tr>
+            <td>Centrales de embalse</td>
+            <td><img src="imagenes/embalse.jpg" width="200" class="img-sombra"></td>
+        </tr>
+        <tr>
+            <td>Centrales de pasada o fluyentes</td>
+            <td><img src="imagenes/pasada.jpg" width="200" class="img-sombra"></td>
+        </tr>
+        <tr>
+            <td>Centrales de bombeo</td>
+            <td><img src="imagenes/bombeo.jpg" width="200" class="img-sombra"></td>
+        </tr>
+    </table>
+</section>
+<br>
+<br>
+<br>
+<!-- MULTIMEDIA -->
+<section id="media" class="sr-anim seccion">
+    <h2>Ejemplo de una turbina</h2>
+    <video class="video" width="330" controls >
+        <source src="imagenes/WhatsApp Video 2025-11-25 at 12.09.20 AM.mp4" type="video/mp4" >
+    </video>
+
+    <h2>Audio explicativo</h2>
+    <audio class="audio" controls>
+        <source src="imagenes/AUDIO.ogg">
+    </audio>
+
+    <h2>Mostracion de como se genera la electricidad</h2>
+    <img src="imagenes/energia.gif" class="gif img-sombra" alt="GIF Hidráulico">
+</section>
+
+<!-- IMÁGENES -->
+<section id="imagenes" class="seccion sr-anim">
+    <h2>Conciencia Historica</h2>
+
+    <p><b>Triptico</b></p>
+    <br>
+    <br>
+    <img src="imagenes/triptico.jpeg" width="850" class="img-sombra">
+    <img src="imagenes/triptico1.jpeg" width="850" class="img-sombra">
+
+
+   <section class="seccion sr-anim">
+    <h2>Prototipo Con Materiales Recliclados</h2>
+    <!-- Imagen dimensionada -->
+    <img src="imagenes/maqueta.jpeg" class="img-dimensionada img-sombra" alt="prototipo">
+</section>
+
+    <p>Imagen como botón:</p>
+<!-- Botón con imagen que redirige a un enlace -->
+<button class="boton-imagen" onclick="window.location.href='https://concepto.de/energia-hidraulica/';">
+    <img src="imagenes/boton.jpg" alt="Mas informacion" width="200">
+</button>
+
+    <BR>
+    <BR>
+    <p><B>Da clic en la siguiente imagen para tu SORPRESA<B></B></p>
+    <a href="imagenes/Energias Limpias.pdf" target="_blank">
+        <img src="imagenes/limpias.jpg" width="700" class="img-sombra">
+    </a>
+
+    <p>Da clic para ver una infografia</p>
+    <a href="imagenes/Infografía Energías Renovables Ilustrado Verde_20251123_182257_0000 (1)_page-0001.jpg">
+        <img src="imagenes/imagen.jpeg" width="150" class="img-sombra">
+    </a>
+
+    <h3> Aqui se muestra una imagen de energia hidraulica</h3>
+    <div class="contenedor-img">
+        <img src="imagenes/Energía hidráulic.png">
+    </div>
+</section>
+
+
+<section id="encuesta" class="glass form-final sr-anim">
+    <h2>Encuesta: ¿Cuál es tu tipo de energía hidráulica favorito?</h2>
+
+    <form method="post">
+        <input type="hidden" name="encuesta" value="1">
+
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" name="nombre" id="nombre" required
+        placeholder="Tu nombre"
+        style="width:90%; padding:10px; border-radius:8px; border:none; margin-bottom:10px;"><br>
+
+        <p><b>1. ¿Qué tipo de energía hidráulica prefieres?</b></p>
+
+        <input type="radio" id="embalse" name="opcion" value="Centrales de embalse" required>
+        <label for="embalse">Centrales de embalse</label><br>
+
+        <input type="radio" id="pasada" name="opcion" value="Centrales de pasada">
+        <label for="pasada">Centrales de pasada</label><br>
+
+        <input type="radio" id="bombeo" name="opcion" value="Centrales de bombeo">
+        <label for="bombeo">Centrales de bombeo</label><br><br>
+
+
+        <!-- PREGUNTA 2 -->
+        <p><b>2. ¿Crees que la energía hidráulica es una opción sostenible?</b></p>
+
+        <input type="radio" id="sostenible1" name="sostenible" value="Sí, totalmente" required>
+        <label for="sostenible1">Sí, totalmente</label><br>
+
+        <input type="radio" id="sostenible2" name="sostenible" value="En parte">
+        <label for="sostenible2">En parte</label><br>
+
+        <input type="radio" id="sostenible3" name="sostenible" value="No mucho">
+        <label for="sostenible3">No mucho</label><br><br>
+
+
+        <!-- PREGUNTA 3 -->
+        <p><b>3. ¿Cuál consideras que es la mayor ventaja de la energía hidráulica?</b></p>
+
+        <input type="radio" id="ventaja1" name="ventaja" value="Renovable" required>
+        <label for="ventaja1">Es renovable</label><br>
+
+        <input type="radio" id="ventaja2" name="ventaja" value="No contamina">
+        <label for="ventaja2">No genera contaminación directa</label><br>
+
+        <input type="radio" id="ventaja3" name="ventaja" value="Eficiente">
+        <label for="ventaja3">Produce mucha energía con eficiencia</label><br><br>
+
+
+        <!-- PREGUNTA 4 -->
+        <p><b>4. ¿Cuál crees que es la mayor desventaja?</b></p>
+
+        <input type="radio" id="desv1" name="desventaja" value="Afecta ecosistemas" required>
+        <label for="desv1">Impacto en los ecosistemas</label><br>
+
+        <input type="radio" id="desv2" name="desventaja" value="Costo alto">
+        <label for="desv2">Alto costo de construcción</label><br>
+
+        <input type="radio" id="desv3" name="desventaja" value="Depende del clima">
+        <label for="desv3">Depende de lluvias y clima</label><br><br>
+
+
+        <!-- PREGUNTA 5 -->
+        <p><b>5. ¿Te gustaría que se construyeran más centrales hidroeléctricas en tu país?</b></p>
+
+        <input type="radio" id="mas1" name="centrales" value="Sí" required>
+        <label for="mas1">Sí</label><br>
+
+        <input type="radio" id="mas2" name="centrales" value="No">
+        <label for="mas2">No</label><br>
+
+        <input type="radio" id="mas3" name="centrales" value="Depende del impacto">
+        <label for="mas3">Depende del impacto ambiental</label><br><br>
+
+
+        <button type="submit" class="btn">Enviar encuesta</button>
+    </form>
+</section>
+
+
+
+
+<section id="comentario" class="glass form-final sr-anim">
+    <h2>Deja tu comentario</h2>
+    <form action="enviar.php" method="post" class="form">
+        <textarea name="mensaje" placeholder="Escribe tu opinión..."></textarea>
+        <button type="submit" class="btn">Enviar</button>
+    </form>
+</section>
+
+<!-- LIBRERÍAS -->
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="script.js"></script>
+</div> <!-- cierre del contenedor general -->
+
+</body>
+</html>
